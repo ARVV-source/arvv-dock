@@ -1,8 +1,8 @@
-# Spanish translation of ARVV Dock.
+# Spanish translation of Terreverte Dock.
 # SPDX-License-Identifier: GPL-3.0-or-later
 msgid ""
 msgstr ""
-"Project-Id-Version: arvv-dock\n"
+"Project-Id-Version: terreverte-dock\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"

@@ -1,9 +1,9 @@
 {
     "KPackageStructure": "Plasma/Applet",
     "KPlugin": {
-        "Id": "arvv.dock",
-        "Name": "ARVV Dock",
-        "Name[es]": "ARVV Dock",
+        "Id": "terreverte.dock",
+        "Name": "Terreverte Dock",
+        "Name[es]": "Terreverte Dock",
         "Description": "Light dock with your pinned and open apps",
         "Description[es]": "Dock ligero con tus apps fijas y abiertas",
         "Icon": "preferences-system-windows",

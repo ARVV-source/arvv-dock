@@ -1,4 +1,4 @@
-# ARVV Dock
+# Terreverte Dock
 
 A short, light dock for KDE Plasma 6. No fixed theme: it uses the system colors. It hides when a window covers it.
 
@@ -9,7 +9,7 @@ A short, light dock for KDE Plasma 6. No fixed theme: it uses the system colors.
 - **Line:** separates pinned apps from the rest.
 - **Dot:** open. **Dash:** in use.
 
-The panel that holds it comes from KDE. If you have [ARVV Launcher](https://github.com/ARVV-source/arvv-launcher) installed, the dock uses it as its menu; if not, it uses the KDE one.
+The panel that holds it comes from KDE. If you have [Terreverte Launcher](https://github.com/ARVV-source/terreverte-launcher) installed, the dock uses it as its menu; if not, it uses the KDE one.
 
 ## Usage
 
